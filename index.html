@@ -125,6 +125,7 @@
                 margin: 5px;
             }
         </style>
+        <script src="coi-serviceworker.min.js"
     </head>
 
     <body>
@@ -152,7 +153,7 @@
                     <label for="debugToggle"> Enable Debug Mode</label>
                 </div>
                 <div id="advancedOptionsBoxThreads" class="advancedOptionsBoxRow">
-                    <input type="checkbox" id="threadsToggle" />
+                    <input type="checkbox" id="threadsToggle" checked="checked" />
                     <label for="threadsToggle"> Enable Threads</label>
                 </div>
                 <div id="advancedOptionsCache" class="advancedOptionsBoxRow">
@@ -171,11 +172,9 @@
             </div>
         </div>
 
-	<script src="coi-serviceworker.min.js"></script>
         <script>
-            let EJS_threads = true;
             let enableDebug = false;
-            let enableThreads = false;
+            let enableThreads = true;
             let browserMode;
 
             const biosFileInput = document.getElementById("inputAdvanced");
